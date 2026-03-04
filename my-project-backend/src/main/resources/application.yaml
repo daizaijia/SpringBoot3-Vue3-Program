@@ -1,0 +1,10 @@
+spring:
+  security:
+    jwt:
+      key: abcdefghijk
+      expire: 7
+  datasource:
+    url: jdbc:mysql://39.107.60.97:3306/test
+    username: remote
+    password: dangzhengjie
+    driver-class-name: com.mysql.cj.jdbc.Driver
