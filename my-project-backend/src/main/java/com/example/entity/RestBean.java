@@ -9,7 +9,7 @@ import com.alibaba.fastjson2.JSONWriter;
  * 在前后端分离架构中，前端只需要 JSON 数据，不需要 HTML 页面。因此，我们需要覆盖 Spring Security 的默认处理逻辑，使用 RestBean 将结果包装成 JSON 返回给前端。
  * 使用记录类型，自动生成构造函数和 getter 方法等。
  */
-public record RestBean<T>(int code, T data, String msg) {
+public record RestBean<T>(int code, T data, String message) {
 
     // 构建带数据的成功响应
     // 默认将 code 设为 200（HTTP 标准成功状态码的业务映射）。

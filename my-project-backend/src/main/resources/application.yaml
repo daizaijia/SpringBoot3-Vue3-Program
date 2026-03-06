@@ -1,5 +1,16 @@
 spring:
+  mail:
+    host: smtp.163.com
+    username: daizaijia123@163.com
+    password: CAgY7B7CyGQmKgKX
+  rabbitmq:
+    addresses: 39.107.60.97:5672
+    username: admin
+    password: admin
+    virtual-host: /
   security:
+    filter:
+      order: -100
     jwt:
       key: abcdefghijk
       expire: 7
