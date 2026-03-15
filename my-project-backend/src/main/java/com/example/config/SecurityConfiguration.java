@@ -49,7 +49,7 @@ public class SecurityConfiguration {
         return http
                 // 授权规则
                 .authorizeHttpRequests(conf -> conf
-                        .requestMatchers("/api/auth/**").permitAll()    // 放行白名单
+                        .requestMatchers("/api/auth/**","/error").permitAll()    // 放行白名单
                         .anyRequest().authenticated()                     // 其他请求必须认证
                 )
                 // 表单登录配置
