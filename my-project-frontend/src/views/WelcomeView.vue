@@ -14,7 +14,11 @@
       <div style="margin-top: 5px;">在这里你可以同行交友，因为都是男的，没有学Java的女生</div>
     </div>
     <div class="right-card">
-      <router-view/>
+      <router-view v-slot="{ Component }">
+        <transition name="el-fade-in-linear" mode="out-in">
+          <component :is="Component"/>
+        </transition>
+      </router-view>
     </div>
   </div>
 </template>
